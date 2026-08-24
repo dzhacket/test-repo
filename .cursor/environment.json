@@ -1,10 +1,10 @@
 {
   "name": "test-repo",
-  "install": "npm ci",
+  "install": "cd /agent/repos/test-repo && npm ci",
   "terminals": [
     {
       "name": "dev-server",
-      "command": "npm run dev",
+      "command": "cd /agent/repos/test-repo && npm run dev",
       "description": "Runs the Express dev server (auto-reload) on port 3000."
     }
   ],
